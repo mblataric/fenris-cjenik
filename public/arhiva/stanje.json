@@ -1,20 +1,20 @@
 {
   "webshop-W01": {
-    "broj_pohrane": 65,
+    "broj_pohrane": 66,
     "datum": "2026-12-01",
-    "zadnja_objava": "01.12.2026. 11:43",
-    "datoteka": "webshop_Zagrebacka ulica 55 Vrbovec_W01_065_01.12.2026_11-43.csv"
+    "zadnja_objava": "01.12.2026. 20:21",
+    "datoteka": "webshop_Zagrebacka ulica 55 Vrbovec_W01_066_01.12.2026_20-21.csv"
   },
   "prodavaonica-P01": {
-    "broj_pohrane": 65,
+    "broj_pohrane": 66,
     "datum": "2026-12-01",
-    "zadnja_objava": "01.12.2026. 11:43",
-    "datoteka": "prodavaonica_Zagrebacka ulica 55 Vrbovec_P01_065_01.12.2026_11-43.csv"
+    "zadnja_objava": "01.12.2026. 20:21",
+    "datoteka": "prodavaonica_Zagrebacka ulica 55 Vrbovec_P01_066_01.12.2026_20-21.csv"
   },
   "prodavaonica-P02": {
-    "broj_pohrane": 65,
+    "broj_pohrane": 66,
     "datum": "2026-12-01",
-    "zadnja_objava": "01.12.2026. 11:43",
-    "datoteka": "prodavaonica_Celine 91 Vrbovec_P02_065_01.12.2026_11-43.csv"
+    "zadnja_objava": "01.12.2026. 20:21",
+    "datoteka": "prodavaonica_Celine 91 Vrbovec_P02_066_01.12.2026_20-21.csv"
   }
 }
