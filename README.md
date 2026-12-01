@@ -20,7 +20,9 @@ Objava cjenika u .csv i .xml obliku prema Odluci o objavi cjenika proizvoda i us
 ## Održavanje
 
 - **Novi proizvod:** u Shopifyju upisati *Sidrena cijena* (cijena na dan prvog uvrštenja u prodaju)
-  i *Sidrena cijena datum*. RIX proizvodima dodati tag `jednokratno-10`.
+  i *Sidrena cijena datum*. RIX proizvodima dodati tag `gotovina-10` (cijena u Shopifyju = maloprodajna,
+  gotovina/virman = −10 %, naplaćuje automatski popust „Gotovina/Virman −10 %“).
+  Stari tag `jednokratno-10` (cijena u Shopifyju = gotovina/virman) vrijedi samo bez `gotovina-10`.
 - **Akcija:** postaviti usporednu cijenu (compare-at) na najnižu cijenu iz zadnjih 30 dana.
   Naziv akcije u cjeniku zadaje se tagom `akcija:Naziv` (zadano: „Rasprodaja“).
 - **Ručna objava:** Actions → Dnevni cjenik → Run workflow (opcija *force* za novu verziju isti dan).

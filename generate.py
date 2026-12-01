@@ -85,9 +85,21 @@ def redak(p, datum_sidrenja):
     tags = [t.lower() for t in p.get("tags") or []]
     cijena = p["price"] / 100
     usporedna = (p.get("compare_at_price") or 0) / 100
-    jednokratno = "jednokratno-10" in tags
+    # Isto kao snippets/price.liquid u temi: oznaka gotovina-10 ima prednost.
+    # gotovina-10: cijena u Shopifyju je maloprodajna, gotovina/virman = cijena x 0,9.
+    # jednokratno-10 (stara shema): cijena u Shopifyju je gotovina/virman, maloprodajna = cijena / 0,9.
+    gotovina10 = "gotovina-10" in tags
+    jednokratno = gotovina10 or "jednokratno-10" in tags
 
-    maloprodajna = round(cijena / 0.9, 2) if jednokratno else cijena
+    if gotovina10:
+        maloprodajna = cijena
+        gotovina = round(p["price"] * 9 / 10) / 100
+    elif jednokratno:
+        maloprodajna = round(cijena / 0.9, 2)
+        gotovina = cijena
+    else:
+        maloprodajna = cijena
+        gotovina = None
     akcija = (not jednokratno) and usporedna > cijena
     naziv_akcije = ""
     najniza = None
@@ -114,7 +126,7 @@ def redak(p, datum_sidrenja):
         "datum_sidrene_cijene": datum if sidrena is not None else "",
         "barkod": p.get("barcode") or "",
         "raspolozivost": "dostupno" if p.get("available") else "nedostupno",
-        "cijena_gotovina_virman": iznos(cijena) if jednokratno else "",
+        "cijena_gotovina_virman": iznos(gotovina) if gotovina is not None else "",
     }
 
 
